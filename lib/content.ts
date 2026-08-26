@@ -154,8 +154,8 @@ export const skills: SkillGroup[] = [
 
 export const education: Education[] = [
   {
-    title: { es: "Licenciatura en Informática", en: "BSc in Computer Science" },
-    place: "Universidad Nacional de La Plata",
+    title: { es: "Tecnicatura Superior en Desarrollo de Software", en: "Higher Technical Degree in Software Development" },
+    place: "IFTS N° 29",
     period: { es: "2023 — Presente", en: "2023 — Present" },
   },
 ];
