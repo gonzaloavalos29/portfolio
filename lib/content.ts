@@ -156,7 +156,7 @@ export const education: Education[] = [
   {
     title: { es: "Tecnicatura Superior en Desarrollo de Software", en: "Higher Technical Degree in Software Development" },
     place: "IFTS N° 29",
-    period: { es: "2023 — Presente", en: "2023 — Present" },
+    period: { es: "2024 — Presente", en: "2024 — Present" },
   },
 ];
 
