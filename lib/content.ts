@@ -72,8 +72,8 @@ export const profile = {
 // --- Sobre mí ---------------------------------------------------------------
 
 export const about: Bilingual = {
-  es: "Estudiante avanzado de Desarrollo de Software y Desarrollador Fullstack con experiencia práctica en Desarrollo Web y Ciencia de Datos. Tengo un historial comprobado en la construcción de soluciones escalables, desde aplicaciones web con arquitectura limpia hasta MVPs de Machine Learning. Me apasiona la tecnología Cloud, la IA y el aprendizaje continuo.",
-  en: "Advanced Software Development student and Fullstack Developer with hands-on experience in Web Development and Data Science. I have a proven track record building scalable solutions, from web applications with clean architecture to Machine Learning MVPs. I'm passionate about Cloud technology, AI and continuous learning.",
+  es: "Estudiante de Desarrollo de Software y Desarrollador Fullstack con experiencia práctica en Desarrollo Web y Ciencia de Datos. Tengo un historial comprobado en la construcción de soluciones escalables, desde aplicaciones web con arquitectura limpia hasta MVPs de Machine Learning. Me apasiona la tecnología Cloud, la IA y el aprendizaje continuo.",
+  en: "Software Development student and Fullstack Developer with hands-on experience in Web Development and Data Science. I have a proven track record building scalable solutions, from web applications with clean architecture to Machine Learning MVPs. I'm passionate about Cloud technology, AI and continuous learning.",
 };
 
 // --- Experiencia ------------------------------------------------------------
