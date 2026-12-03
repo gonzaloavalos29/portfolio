@@ -160,10 +160,20 @@ export const projects: Project[] = [
     image: "/projects/zle-store-analytics.png",
   },
   {
-    title: "ForIT — Web y reconocimiento de talento",
+    title: "ForIT Reconocimientos — Red social interna",
     description: {
-      es: "Sitio web de ForIT Software Factory con renderizado del lado del servidor y página de talento. La página de talento suma, encima de los perfiles de Airtable, los badges públicos de la plataforma interna de reconocimiento de empleados, con caché y un flag para encender la integración.",
-      en: "ForIT Software Factory's website with server-side rendering and a talent page. On top of the Airtable profiles, the talent page shows public badges from the internal employee recognition platform, with caching and a flag to turn the integration on.",
+      es: "App interna para que los equipos se reconozcan entre sí: elegís a un compañero, le das una medalla digital (Sherlock del Bug, Ninja del PR, Destrabe Express…) y un mensaje, y aparece en el feed del equipo. Monorepo con arquitectura limpia: dominio compartido, API con Prisma y frontend en React con Tailwind CSS.",
+      en: "Internal app for teams to recognize each other: pick a teammate, give them a digital badge (Bug Sherlock, PR Ninja, Express Unblocker…) and a message, and it shows up in the team feed. Clean-architecture monorepo: shared domain, Prisma API and a React frontend with Tailwind CSS.",
+    },
+    tags: ["React", "TypeScript", "Prisma", "Tailwind CSS", "Clean Architecture"],
+    demo: "https://recognitions-app-1.onrender.com/",
+    image: "/projects/forit-reconocimientos.png",
+  },
+  {
+    title: "ForIT — Sitio web",
+    description: {
+      es: "Sitio web de ForIT Software Factory con renderizado del lado del servidor y página de talento. La página de talento suma, encima de los perfiles de Airtable, los badges públicos de la app de reconocimientos, con caché y un flag para encender la integración.",
+      en: "ForIT Software Factory's website with server-side rendering and a talent page. On top of the Airtable profiles, the talent page shows public badges from the recognitions app, with caching and a flag to turn the integration on.",
     },
     tags: ["React", "SSR", "Express", "Tailwind CSS", "Airtable"],
     demo: "https://forit.ar",
