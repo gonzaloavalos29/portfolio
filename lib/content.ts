@@ -109,20 +109,20 @@ export const experiences: Experience[] = [
     period: { es: "Feb. 2026 — Presente", en: "Feb. 2026 — Present" },
     bullets: [
       {
-        es: "Desarrollé una plataforma interna de reconocimiento de empleados usando React, Tailwind CSS y Arquitectura Limpia.",
-        en: "Built an internal employee recognition platform using React, Tailwind CSS and Clean Architecture.",
+        es: "Desarrollé la app de reconocimientos de ForIT, una red social interna con medallas digitales y feed de equipo, en un monorepo con arquitectura limpia, React, Tailwind CSS y Prisma.",
+        en: "Built ForIT's recognitions app, an internal social network with digital badges and a team feed, in a clean-architecture monorepo with React, Tailwind CSS and Prisma.",
       },
       {
-        es: "Contribuí a un proyecto real con cliente, desarrollando una plataforma de E-commerce.",
-        en: "Contributed to a real client project, developing an E-commerce platform.",
+        es: "En ZLE Store, un e-commerce mayorista en producción para un cliente, trabajé sobre la gestión de pedidos: listado con filtros persistentes y vista compacta, armado de pedidos por condición de venta y stock por depósito, y etiquetas de pedido protegidas con token firmado.",
+        en: "On ZLE Store, a wholesale e-commerce in production for a client, I worked on order management: an order list with persistent filters and a compact view, order building by sale condition and per-warehouse stock, and order labels protected by a signed token.",
       },
       {
-        es: "Trabajé en un entorno monorepo con herramientas estándar de la industria: Docker, Git, ESLint, pnpm/Yarn y Node.js.",
-        en: "Worked in a monorepo environment with industry-standard tooling: Docker, Git, ESLint, pnpm/Yarn and Node.js.",
+        es: "Cubrí con tests los casos de uso de pedidos y stock, y documenté cada entrega con reportes de QA y evidencia.",
+        en: "Covered the order and stock use cases with tests, and documented each delivery with QA reports and evidence.",
       },
       {
-        es: "Colaboré con el equipo aplicando buenas prácticas de codificación y diseño de software modular.",
-        en: "Collaborated with the team applying coding best practices and modular software design.",
+        es: "Trabajé con flujo de pull requests, code review y ramas por release, en monorepos con TypeScript, Docker, Yarn/pnpm y ESLint.",
+        en: "Worked with a pull request flow, code review and release branches, in monorepos with TypeScript, Docker, Yarn/pnpm and ESLint.",
       },
     ],
   },
@@ -196,19 +196,23 @@ export const projects: Project[] = [
 export const skills: SkillGroup[] = [
   {
     category: { es: "Lenguajes", en: "Languages" },
-    items: ["Python", "JavaScript", "Java", "C# .NET", "SQL"],
+    items: ["TypeScript", "JavaScript", "Python", "Java", "SQL", "C# .NET"],
   },
   {
-    category: { es: "Frameworks y librerías", en: "Frameworks & Libraries" },
-    items: ["React", "Node.js", "Spring Boot", "Tailwind CSS"],
+    category: { es: "Frontend", en: "Frontend" },
+    items: ["React", "Next.js", "Tailwind CSS", "Vite"],
+  },
+  {
+    category: { es: "Backend", en: "Backend" },
+    items: ["Node.js", "Express", "FastAPI", "Spring Boot", "Prisma"],
   },
   {
     category: { es: "Datos y ML", en: "Data & ML" },
-    items: ["Machine Learning", "SQL Server", "SQLite", "ETL", "Pandas"],
+    items: ["PostgreSQL", "SQLite", "Machine Learning", "Pandas", "ETL", "Looker Studio"],
   },
   {
-    category: { es: "Herramientas", en: "Tools" },
-    items: ["Docker", "Git", "ESLint", "pnpm / Yarn"],
+    category: { es: "Cloud y herramientas", en: "Cloud & Tools" },
+    items: ["Oracle Cloud (OCI)", "Docker", "Cloudflare Workers", "Git", "pnpm / Yarn"],
   },
 ];
 
