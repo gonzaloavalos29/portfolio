@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { useI18n } from "@/lib/i18n";
 import { projects, ui, type Project } from "@/lib/content";
@@ -12,8 +13,20 @@ function ProjectCard({ project }: { project: Project }) {
     <motion.article
       whileHover={{ y: -6 }}
       transition={{ type: "spring", stiffness: 300, damping: 25 }}
-      className="card-glow group flex h-full flex-col rounded-2xl border border-border bg-surface/40 p-6"
+      className="card-glow group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-surface/40"
     >
+      {project.image && (
+        <div className="relative aspect-[16/10] overflow-hidden border-b border-border">
+          <Image
+            src={project.image}
+            alt={project.title}
+            fill
+            sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+            className="object-cover object-top transition duration-500 group-hover:scale-105"
+          />
+        </div>
+      )}
+      <div className="flex flex-1 flex-col p-6">
       <div className="mb-4 flex items-start justify-between gap-4">
         <h3 className="text-xl font-bold transition group-hover:text-accent">
           {project.title}
@@ -71,6 +84,7 @@ function ProjectCard({ project }: { project: Project }) {
           )}
         </div>
       )}
+      </div>
     </motion.article>
   );
 }

@@ -13,6 +13,7 @@ export type Project = {
   tags: string[];
   repo?: string;
   demo?: string;
+  image?: string;
 };
 
 export type SkillGroup = {
@@ -66,7 +67,7 @@ export const profile = {
   // Poné tu CV en public/cv.pdf y dejá esto en "/cv.pdf" para mostrar el botón.
   resumeUrl: "/cv.pdf",
   // Tu foto: guardala en public/profile.jpg (o cambiá la ruta). "" para ocultar.
-  avatar: "/profile.jpg",
+  avatar: "/profile.png",
 };
 
 // --- Sobre mí ---------------------------------------------------------------
@@ -79,6 +80,29 @@ export const about: Bilingual = {
 // --- Experiencia ------------------------------------------------------------
 
 export const experiences: Experience[] = [
+  {
+    role: { es: "Desarrollador Fullstack", en: "Fullstack Developer" },
+    company: "Forte Innovation",
+    period: { es: "Nov. 2026 — Presente", en: "Nov. 2026 — Present" },
+    bullets: [
+      {
+        es: "Desarrollo SP-03 Smart Utility Management, un servicio de monitoreo de energía, agua y ambiente para un parque industrial inteligente, dentro del programa IndustriAI Hub.",
+        en: "Building SP-03 Smart Utility Management, an energy, water and environment monitoring service for a smart industrial park, part of the IndustriAI Hub program.",
+      },
+      {
+        es: "Construí el frontend en React y TypeScript: tablero con KPIs, vistas por rubro, panel de umbrales y reglas, tema claro/oscuro e internacionalización ES/EN.",
+        en: "Built the React and TypeScript frontend: KPI dashboard, per-domain views, thresholds and rules panel, light/dark theme and ES/EN internationalization.",
+      },
+      {
+        es: "Implementé la API en FastAPI sobre PostgreSQL + TimescaleDB, con autenticación JWT, control de acceso por roles (RBAC) y seguridad por fila (RLS).",
+        en: "Implemented the FastAPI backend on PostgreSQL + TimescaleDB, with JWT authentication, role-based access control (RBAC) and row-level security (RLS).",
+      },
+      {
+        es: "Dockericé el entorno completo y documenté la validación TRL-5 con casos de prueba y evidencia reproducible.",
+        en: "Dockerized the full environment and documented the TRL-5 validation with test cases and reproducible evidence.",
+      },
+    ],
+  },
   {
     role: { es: "Desarrollador Web Fullstack", en: "Fullstack Web Developer" },
     company: "ForIT Software Factory",
@@ -108,22 +132,50 @@ export const experiences: Experience[] = [
 
 export const projects: Project[] = [
   {
+    title: "Veta Brava — Cuchillería de autor",
+    description: {
+      es: "Tienda online de cuchillos de autor con estética editorial: catálogo, carrito y panel de administración para gestionar productos. Corre sobre Cloudflare Workers con base de datos D1 y Drizzle ORM.",
+      en: "Online store for handcrafted knives with an editorial look: catalog, cart and an admin panel to manage products. Runs on Cloudflare Workers with a D1 database and Drizzle ORM.",
+    },
+    tags: ["React", "Next.js", "Cloudflare Workers", "Drizzle", "Tailwind CSS"],
+    image: "/projects/veta-brava.png",
+  },
+  {
+    title: "IndustriAI Hub — Smart Utility Management",
+    description: {
+      es: "Plataforma de monitoreo industrial para un parque inteligente: landing bilingüe, módulos por servicio y panel de telemetría. Frontend en React con TanStack Router, API en FastAPI y Postgres + TimescaleDB con seguridad por fila (RLS).",
+      en: "Industrial monitoring platform for a smart industrial park: bilingual landing, per-service modules and a telemetry dashboard. React frontend with TanStack Router, FastAPI backend and Postgres + TimescaleDB with row-level security (RLS).",
+    },
+    tags: ["React", "TanStack Router", "FastAPI", "TimescaleDB", "Docker"],
+    image: "/projects/industriai-hub.png",
+  },
+  {
+    title: "ZLE Store — E-commerce mayorista",
+    description: {
+      es: "E-commerce mayorista en producción, con tienda pública y panel de administración con analítica y proyección de stock, capital por depósito y forecast estacional. Monorepo con arquitectura limpia: dominio con casos de uso, API en Express + SQLite y frontend en React + Vite.",
+      en: "Wholesale e-commerce in production, with a public storefront and an admin panel featuring stock analytics and projections, capital per warehouse and seasonal forecasting. Clean-architecture monorepo: domain with use cases, Express + SQLite API and React + Vite frontend.",
+    },
+    tags: ["React", "TypeScript", "Express", "SQLite", "Clean Architecture"],
+    demo: "https://zlestore.com",
+    image: "/projects/zle-store-analytics.png",
+  },
+  {
+    title: "ForIT — Web y reconocimiento de talento",
+    description: {
+      es: "Sitio web de ForIT Software Factory con renderizado del lado del servidor y página de talento. La página de talento suma, encima de los perfiles de Airtable, los badges públicos de la plataforma interna de reconocimiento de empleados, con caché y un flag para encender la integración.",
+      en: "ForIT Software Factory's website with server-side rendering and a talent page. On top of the Airtable profiles, the talent page shows public badges from the internal employee recognition platform, with caching and a flag to turn the integration on.",
+    },
+    tags: ["React", "SSR", "Express", "Tailwind CSS", "Airtable"],
+    demo: "https://forit.ar",
+    image: "/projects/forit.png",
+  },
+  {
     title: "ChurnInsight — Predicción de abandono",
     description: {
       es: "MVP de Machine Learning desarrollado en un hackaton para predecir la intención de abandono de clientes. Hice el Análisis Exploratorio (EDA), limpieza de datos y entrenamiento de modelos (Random Forest, Regresión Logística), e integré el modelo en una API REST con Spring Boot. Prioricé F1-Score y Recall para minimizar falsos negativos.",
       en: "Machine Learning MVP built during a hackathon to predict customer churn. I handled Exploratory Data Analysis (EDA), data cleaning and model training (Random Forest, Logistic Regression), and integrated the model into a Spring Boot REST API. I prioritized F1-Score and Recall to minimize false negatives.",
     },
     tags: ["Python", "Machine Learning", "Spring Boot", "Java", "REST API"],
-    repo: "",
-    demo: "",
-  },
-  {
-    title: "Food Orders",
-    description: {
-      es: "App fullstack de pedidos de comida con catálogo, carrito y panel de órdenes. Backend con Prisma y una capa de servicios en el frontend, testeado con Vitest y React Testing Library.",
-      en: "Fullstack food ordering app with catalog, cart and orders panel. Prisma backend and a frontend service layer, tested with Vitest and React Testing Library.",
-    },
-    tags: ["Next.js", "Prisma", "TypeScript", "Vitest"],
     repo: "",
     demo: "",
   },
@@ -164,12 +216,66 @@ export const education: Education[] = [
 
 export const certifications: Certification[] = [
   {
+    title: "Business Intelligence",
+    issuer: "Talento Tech — Agencia de Habilidades para el Futuro",
+    period: { es: "Nov. 2026", en: "Nov. 2026" },
+    detail: {
+      es: "80 horas. Normalización y modelado de datos, y dashboards en Looker Studio. Proyecto final: diagnóstico de ventas de un e-commerce.",
+      en: "80 hours. Data normalization and modeling, and dashboards in Looker Studio. Final project: sales diagnosis for an e-commerce business.",
+    },
+  },
+  {
+    title: "Oracle Agentic AI Certified Foundations Associate",
+    issuer: "Oracle",
+    period: { es: "Sep. 2026 — Vence sep. 2028", en: "Sep. 2026 — Expires Sep. 2028" },
+    detail: {
+      es: "Certificación oficial de Oracle en fundamentos de IA agéntica: agentes, herramientas y flujos autónomos sobre modelos de lenguaje.",
+      en: "Official Oracle certification in agentic AI foundations: agents, tools and autonomous workflows on top of language models.",
+    },
+  },
+  {
+    title: "Cybersecurity Foundations Bootcamp",
+    issuer: "Cybersecurity Institute — BASE4 Security",
+    period: { es: "Ago. 2026 — Sep. 2026", en: "Aug. 2026 — Sep. 2026" },
+    detail: {
+      es: "Ocho módulos con examen final integrador: riesgos y cumplimiento, gestión de incidentes y forense digital, Blue Team, amenazas y TTPs, ethical hacking, AppSec y DevSecOps.",
+      en: "Eight modules with a final comprehensive exam: risk and compliance, incident management and digital forensics, Blue Team, threats and TTPs, ethical hacking, AppSec and DevSecOps.",
+    },
+  },
+  {
+    title: "Claude Code in Action",
+    issuer: "Anthropic",
+    period: { es: "Ago. 2026", en: "Aug. 2026" },
+    detail: {
+      es: "Desarrollo de software asistido por IA con Claude Code: contexto del proyecto, herramientas y flujos de trabajo con agentes.",
+      en: "AI-assisted software development with Claude Code: project context, tools and agent-driven workflows.",
+    },
+  },
+  {
+    title: "Python Essentials 1 y 2",
+    issuer: "Cisco Networking Academy",
+    period: { es: "Ene. 2025 — Ago. 2026", en: "Jan. 2025 — Aug. 2026" },
+    detail: {
+      es: "Programación en Python desde los fundamentos hasta la programación orientada a objetos, módulos, excepciones y manejo de archivos.",
+      en: "Python programming from the fundamentals to object-oriented programming, modules, exceptions and file handling.",
+    },
+  },
+  {
     title: "Iniciación a la Programación con Python",
     issuer: "Talento Tech — Agencia de Habilidades para el Futuro",
-    period: { es: "Mar. 2026 — Presente", en: "Mar. 2026 — Present" },
+    period: { es: "Mar. 2026 — Jul. 2026", en: "Mar. 2026 — Jul. 2026" },
     detail: {
       es: "Lógica de programación, algoritmos y estructuras de datos. Bases de datos relacionales con SQLite3 y operaciones CRUD.",
       en: "Programming logic, algorithms and data structures. Relational databases with SQLite3 and CRUD operations.",
+    },
+  },
+  {
+    title: "Oracle Cloud Infrastructure Foundations Associate 2025",
+    issuer: "Oracle",
+    period: { es: "Nov. 2025 — Vence nov. 2027", en: "Nov. 2025 — Expires Nov. 2027" },
+    detail: {
+      es: "Certificación oficial de Oracle en los fundamentos de OCI: cómputo, redes, almacenamiento, seguridad e identidad. Preparada con la ruta de formación OCI de ONE.",
+      en: "Official Oracle certification in OCI fundamentals: compute, networking, storage, security and identity. Prepared through ONE's OCI learning path.",
     },
   },
   {
@@ -188,6 +294,15 @@ export const certifications: Certification[] = [
     detail: {
       es: "140 horas de formación en inserción laboral, comunicación y trabajo en equipo.",
       en: "140 hours of training in job readiness, communication and teamwork.",
+    },
+  },
+  {
+    title: "Introduction to Cybersecurity",
+    issuer: "Cisco Networking Academy",
+    period: { es: "Feb. 2024", en: "Feb. 2024" },
+    detail: {
+      es: "Badge verificado. Fundamentos de ciberseguridad, amenazas comunes y buenas prácticas para proteger datos y dispositivos.",
+      en: "Verified badge. Cybersecurity fundamentals, common threats and best practices to protect data and devices.",
     },
   },
 ];
